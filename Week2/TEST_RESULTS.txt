@@ -1,0 +1,20 @@
+WEEK 2 TEST SUITE VALIDATION
+============================
+
+Test locations:
+- tests/test_rules.py
+- tests/test_integration.py
+
+Test runner:
+- run_all_tests.py (repository root)
+
+Command executed:
+- python run_all_tests.py
+
+Result:
+- 24 tests collected
+- 24 tests passed
+- 0 tests failed
+
+The runner delegates to pytest and runs the test modules currently present in tests/.
+This Week 2 repository does not include the separate Week 3 test_edge_cases.py module.
