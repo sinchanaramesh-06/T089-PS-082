@@ -10,6 +10,9 @@
 
 This project implements a registry and settlement engine for Renewable Energy Certificates (RECs) and Carbon Credits. It supports generator registration, certificate issuance, double-auction trading, financial settlement, certificate transfers, and Renewable Purchase Obligation (RPO) compliance.
 
+## Demo Video 
+https://drive.google.com/file/d/1grEussP780dVUx6D3bb-Fqs2f1jntZKA/view?usp=sharing
+
 ## How to Run the Project
 
 ### 1. Prerequisites
